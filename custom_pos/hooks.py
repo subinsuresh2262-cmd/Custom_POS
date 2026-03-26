@@ -1,10 +1,15 @@
+page_js = {
+    "point-of-sale": "public/js/pos_item_cart_override.js",
+}
+app_include_js = [
+    "/assets/custom_pos/js/pos_item_cart_override.js",
+]
 app_name = "custom_pos"
 app_title = "custom_pos"
 app_publisher = "subin"
 app_description = "custom_pos"
 app_email = "subin@gmail.com"
 app_license = "mit"
-
 # Apps
 # ------------------
 
